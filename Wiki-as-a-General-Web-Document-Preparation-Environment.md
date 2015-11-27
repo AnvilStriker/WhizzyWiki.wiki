@@ -8,3 +8,6 @@ Currently I maintain these reStructuredText source documents in a regular Mercur
 
 The good news is that GitHub's wiki editor (maybe its whole wiki ecosystem) appears to be based on [Gollum](https://github.com/gollum/gollum), which is open source, and which can be [deployed](https://github.com/gollum/gollum/wiki/Installation) in a variety of different ways on a number of different OS's 
 including [OS X](https://github.com/gollum/gollum/wiki/Installation#os-x). Yay! One minor limitation is that Gollum doesn't directly support RST's `include::` directive (preferring its own include mechanism instead), but it should be a small matter of filtering to replace Gollum's include macros with `include::` directives for pages that I want to render using *just* the reStructuredText tools.
+
+Gollum-related links:
+* [YouTube demo](https://www.youtube.com/watch?v=gj1qqK3Oku8) of Gollum features (using a locally-installed instance). 
