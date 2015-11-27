@@ -3,7 +3,7 @@ Welcome to the WhizzyWiki wiki!
 This is where I experiment with the GitHub wiki facility. Things I'm curious to explore include:
 * How does it compare with the Bitbucket wiki facility?
 * Can I really use *any* Git/GitHub workflow (including pull requests) to manage its content?
-* How useful is it as a more [general document preparation environment](../Wiki-as-a-General-Web-Document-Preparation-Environment) for collections of webpages
+* How useful is it as a more [general document preparation environment](Wiki-as-a-General-Web-Document-Preparation-Environment) for collections of webpages
   intended to be hosted on other sites?
 * How useful might it be as my long-sought "All-Singing, All-Dancing Generalized Link-Capturing 
   Note-Taking Utility"?
